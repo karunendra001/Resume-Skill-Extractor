@@ -1,0 +1,99 @@
+AKASH KUMAR
+
+Software Engineer
+
+Email: akashkumar@gmail.com
+Phone: +91-9876543210
+
+Address:
+Bangalore, Karnataka, India
+
+LinkedIn:
+https://www.linkedin.com/in/akashkumar
+
+GitHub:
+https://github.com/akashkumar
+
+Career Objective
+
+A passionate Software Engineer with strong knowledge of Python, Machine Learning, Artificial Intelligence, Data Science, and Web Development. Looking for an opportunity to contribute to innovative software projects while improving my technical and problem-solving skills.
+
+Education
+
+Bachelor of Technology (B.Tech)
+Information Technology
+Rajiv Gandhi Institute of Petroleum Technology
+Amethi, Uttar Pradesh
+2024 - 2028
+CGPA: 8.2
+
+Experience
+
+Software Engineering Intern
+Google
+Bangalore, Karnataka
+May 2026 - July 2026
+
+Responsibilities
+
+Developed Python automation scripts.
+
+Worked on Machine Learning models.
+
+Built REST APIs using Flask.
+
+Managed cloud resources using AWS.
+
+Collaborated using Git and GitHub.
+
+Projects
+
+Resume Skill Extractor using NLTK and spaCy
+
+Face Detection System using OpenCV
+
+Student Management System using Python and MySQL
+
+Weather Prediction using Machine Learning
+
+Technical Skills
+
+Python
+Java
+C++
+SQL
+HTML
+CSS
+JavaScript
+Machine Learning
+Deep Learning
+Artificial Intelligence
+Data Science
+TensorFlow
+Keras
+PyTorch
+OpenCV
+NumPy
+Pandas
+Scikit-learn
+Flask
+Django
+AWS
+Docker
+Git
+GitHub
+Linux
+MySQL
+
+Soft Skills
+
+Leadership
+Communication
+Problem Solving
+Critical Thinking
+Teamwork
+
+Languages
+
+English
+Hindi
